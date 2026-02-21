@@ -1,0 +1,922 @@
+body {
+    margin: 0px;
+    padding: 0px;
+}
+
+.nav {
+    height: 50px;
+    background-color: black;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    padding: 25px 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0px;
+    z-index: 1;
+}
+
+.nav:hover {
+    cursor: pointer;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+
+}
+
+.home:hover {
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: underline;
+    transform: scaleX(110%);
+    transition: all 0.43s ease-out;
+}
+
+.service:hover {
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: underline;
+    transform: scaleX(110%);
+    transition: all 0.43s ease-out;
+}
+
+.product:hover {
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: underline;
+    transform: scaleX(110%);
+    transition: all 0.43s ease-out;
+}
+
+.sign:hover {
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: underline;
+    transform: scaleX(110%);
+    transition: all 0.43s ease-out;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 4px;
+}
+
+.profile {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 150px;
+}
+
+.Marketing small {
+    color: grey;
+    font-weight: bolder;
+    font-size: 20px;
+}
+
+.Marketing {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+
+}
+
+.Marketing h2 {
+    color: azure;
+    font-weight: bolder;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.Marketing p {
+    color: grey;
+    font-size: 20px;
+}
+
+.Marketing button {
+    border: 2px solid white;
+    width: 150px;
+    padding: 11px;
+    margin: 20px 0px;
+    background-color: rgb(37, 37, 223);
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 18px;
+    transition: all 0.43s ease-out;
+}
+
+.Marketing button:hover {
+    cursor: pointer;
+    transform: scaleX(110%);
+    transition: all 0.43s ease-out;
+}
+
+.profile img {
+    display: flex;
+    height: 400px;
+
+
+}
+
+.second {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    padding: 150px;
+
+}
+
+.image2 img {
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    height: 500px;
+}
+
+.sec-cont {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    padding: 40px;
+    width: 50%;
+}
+
+.second p {
+    display: flex;
+    align-content: start;
+    color: cyan;
+    font-size: 25px;
+}
+
+.second h3 {
+    font-weight: bold;
+    font-size: 40px;
+    margin: 0px;
+    padding: 5px;
+}
+
+.cont {
+    padding: 10px;
+    font-size: 20px;
+}
+
+.second button {
+    height: 50px;
+    width: 200px;
+    margin: 10px;
+    font-weight: bold;
+    font-size: 18px;
+    background-color: rgb(59, 46, 239);
+    color: aliceblue;
+    border: white;
+    border-radius: 5px;
+    transition: all 0.43s ease-out;
+}
+
+.second button:hover {
+    cursor: pointer;
+    transform: scaleX(110%);
+    transition: all 0.43s ease-out;
+}
+
+.third {
+    background-color: black;
+    display: flex;
+    color: aliceblue;
+    justify-content: space-between;
+    padding: 150px;
+    height: 450px;
+
+}
+
+.instant {
+    display: flex;
+    flex-direction: column;
+    align-content: flex-start;
+}
+
+.instant small {
+    font-size: 20px;
+    color: grey;
+    font-weight: bold;
+    padding: 0px;
+    align-content: flex-start;
+}
+
+.instant h2 {
+    padding: 0px;
+    font-size: 50px;
+    align-content: flex-start;
+}
+
+.instant p {
+    font-size: 20px;
+    color: grey;
+    padding: 0px;
+    align-content: flex-start;
+
+}
+
+.instant button {
+    background-color: rgb(35, 35, 229);
+    color: white;
+    border: 2px solid white;
+    border-radius: 5px;
+    padding: 10px;
+    width: 150px;
+    font-weight: bold;
+    font-size: 18px;
+    transition: all 0.43s ease-out;
+}
+
+.instant button:hover {
+    cursor: pointer;
+    transform: scaleX(110%);
+    transition: all 0.43s ease-out;
+
+}
+
+.thirdimg img {
+    height: 300px;
+    width: 600px;
+}
+
+.serve {
+    background-color: blue;
+    color: rgb(206, 197, 197);
+    display: flex;
+}
+
+.main {
+    font-weight: bolder;
+    font-size: 40px;
+    display: flex;
+    padding: 5px;
+    background-color: blue;
+    color: rgb(249, 242, 242);
+    align-items: center;
+    justify-content: center;
+
+}
+
+.serve {
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.start {
+    height: 500px;
+    background-color: black;
+    border-radius: 5px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.43s ease-out;
+
+}
+
+.box-one {
+    display: flex;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 35px;
+    padding: 10px;
+    margin-bottom: 0px;
+
+}
+
+.start:hover {
+    cursor: pointer;
+    transform: scaleY(110%);
+    transition: all 0.43s ease-out;
+}
+
+.box-two {
+    display: flex;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 35px;
+    padding: 10px;
+    margin-bottom: 0px;
+
+}
+
+.box-three {
+    display: flex;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 30px;
+    margin-bottom: 0px;
+
+}
+
+.gold {
+    background-color: black;
+    border-radius: 5px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.gold:hover {
+    cursor: pointer;
+    transform: scaleY(110%);
+    transition: all 0.43s ease-out;
+}
+
+.diamond {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 5px;
+    width: 300px;
+}
+
+.diamond:hover {
+    cursor: pointer;
+    transform: scaleY(110%);
+    transition: all 0.43s ease-out;
+}
+
+.money {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+    font-weight: bold;
+
+
+}
+
+.month {
+
+    align-items: center;
+}
+
+.users {
+    color: grey;
+
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.budget {
+
+    color: grey;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+
+}
+
+.analytic {
+    margin: 20px;
+    color: grey;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+
+}
+
+.serve button {
+    background-color: rgb(49, 49, 237);
+    color: antiquewhite;
+    margin: 20px;
+    border-radius: 5px;
+    border: none;
+    height: 40px;
+    width: 250px;
+}
+
+.serve button:hover {
+    background-color: rgb(43, 152, 231);
+}
+
+.secure {
+    background-color: #97c6f8;
+    color: white;
+    display: flex;
+    padding: 55px;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+}
+
+.data {
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    color: grey;
+}
+
+.big {
+    font-size: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0px;
+    line-height: 1.1;
+    font-weight: bold;
+}
+
+.safe {
+    color: grey;
+    font-size: 18px;
+}
+
+.secure button {
+    background-color: rgb(49, 49, 237);
+    color: antiquewhite;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    height: 40px;
+    width: 250px;
+}
+
+.secure button:hover {
+    cursor: pointer;
+    transform: scaleX(110%);
+    background-color: rgb(77, 77, 152);
+}
+
+.safe-img img {
+    border-radius: 15px;
+    height: 300px;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(14, 21, 31);
+    color: azure;
+    align-items: center;
+    justify-content: center;
+    margin: 0px;
+
+}
+
+.dehta {
+    font-size: 30px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.dehta-two {
+    margin: 0px;
+    font-size: 22px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.mail {
+    display: flex;
+    justify-content: space-between;
+    align-content: space-between;
+    margin: 25px;
+    height: 40px;
+    border-radius: 10px;
+}
+
+.button {
+    background-color: rgb(17, 17, 242);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: 300;
+}
+
+.button:hover {
+    background-color: rgb(91, 91, 221);
+}
+
+.foot {
+    display: flex;
+    background-color: rgb(14, 21, 31);
+    color: antiquewhite;
+    justify-content: space-around;
+    padding: 20px;
+
+
+}
+
+.about h3 {
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+
+}
+
+.about a {
+    font-size: 18px;
+    font-weight: lighter;
+    text-decoration: none;
+    color: white;
+}
+
+.about a:hover {
+    color: blue;
+}
+
+.video h3 {
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.video a {
+    font-size: 18px;
+    font-weight: lighter;
+    text-decoration: none;
+    color: white;
+
+
+}
+
+.video a:hover {
+    color: blue;
+}
+
+.contact h3 {
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.contact a {
+    font-size: 18px;
+    font-weight: lighter;
+    text-decoration: none;
+    color: white;
+
+}
+
+.contact a:hover {
+    color: blue;
+
+}
+
+.social h3 {
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+.social a {
+    font-size: 18px;
+    font-weight: lighter;
+    text-decoration: none;
+    color: white;
+
+}
+
+.social a:hover {
+    color: blue;
+}
+
+.last {
+    display: flex;
+    background-color: rgb(14, 21, 31);
+    justify-content: space-around;
+    color: beige;
+    padding: 50px;
+
+}
+
+.tag {
+    font-weight: bold;
+}
+
+.last img {
+    background-color: antiquewhite;
+}
+
+.tag:hover {
+    cursor: pointer;
+    color: blue;
+}
+
+.last img:hover {
+    background-color: rgb(28, 34, 215);
+}
+
+
+@media screen and (max-width: 1300px) {
+    .profile img {
+        height: 200px;
+    }
+
+    .profile {
+        padding: 100px;
+    }
+
+    .Marketing h2 {
+        font-size: 25px;
+        margin: 5px;
+    }
+
+    .thirdimg img {
+        height: 300px;
+        width: 350px;
+    }
+
+    .sec-cont {
+        width: 150%;
+    }
+
+    .image2 img {
+        height: 400px;
+    }
+
+    .second h3 {
+        font-size: 30px;
+
+        padding: 4px;
+    }
+
+    .button {
+        width: 150px;
+        font-weight: 600;
+    }
+
+    .instant h2 {
+        font-size: 30px;
+    }
+
+    .third {
+
+        padding: 100px;
+        height: 350px;
+
+    }
+
+    .big {
+        font-size: 30px;
+
+    }
+
+    .eml {
+        width: 300px;
+    }
+
+    .foot {
+        padding: 0px;
+    }
+
+    .about a {
+        font-size: 20px;
+
+    }
+
+    .video a {
+        font-size: 20px;
+    }
+
+    .contact a {
+        font-size: 20px;
+    }
+
+    .social a {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    .sec-cont {
+        justify-content: center;
+        width: 100%;
+        height: 400px;
+        padding: 10px;
+    }
+
+    .sec-cont p {
+        margin: 0px;
+        justify-content: center;
+    }
+
+    .second h3 {
+        font-size: 30px;
+        padding: 2px;
+    }
+
+    .second button {
+        margin: 0px;
+        font-size: 16px;
+
+    }
+
+    cont {
+        font-size: 25px;
+    }
+
+    .serve {
+        padding: 50px;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .start {
+        padding: 10px;
+        justify-content: space-around;
+        margin: 20px;
+    }
+
+    .gold {
+        padding: 10px;
+        justify-content: space-around;
+        margin: 20px;
+    }
+
+    .diamond {
+        padding: 10px;
+        justify-content: space-around;
+        margin: 20px;
+
+    }
+
+    .safe-img img {
+        height: 250px;
+    }
+
+    .image2 img {
+        align-items: center;
+        height: 350px;
+    }
+
+    .thirdimg img {
+        height: 250px;
+        width: 300px;
+    }
+}
+
+@media screen and (max-width: 770px) {
+    .secure {
+        padding: 45px;
+
+    }
+
+    .safe-img img {
+        height: 200px;
+        width: 300px;
+    }
+
+    .content {
+        width: 50%;
+    }
+
+    .secure button {
+        font-weight: 700;
+        height: 45px;
+        width: 150px;
+    }
+
+    .dehta {
+        font-size: 20px;
+    }
+
+    .dehta-two {
+        font-size: 20px;
+    }
+
+    .mail {
+        display: flex;
+        flex-direction: column;
+        margin: 15px;
+        height: 90px;
+    }
+
+    .eml {
+        width: 350px;
+        height: 30px;
+
+    }
+
+    .button {
+        width: 300px;
+        height: 40px;
+
+    }
+
+}
+
+@media screen and (max-width: 770px) and (min-width: 300px) {
+    .nav {
+        padding: 5px 5px;
+
+    }
+
+    .nav ul {
+        font-weight: 200;
+    }
+
+    .nav ul li a {
+        font-size: 12px;
+    }
+
+    .profile {
+        padding: 50px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image img {
+        align-content: center;
+
+
+    }
+
+    .Marketing {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .second {
+        padding: 50px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+
+    .sec-cont {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .third {
+        padding: 50px;
+        flex-direction: column;
+        height: auto;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .thirdimg img {
+        margin-top: 10px;
+    }
+
+    .instant {
+        align-items: center;
+    }
+
+    .secure {
+        flex-direction: column;
+        padding: 50px;
+    }
+
+    .safe-img img {
+        height: 250px;
+    }
+
+    .content {
+        width: 90%;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .dehta {
+        font-size: 200;
+        align-items: center;
+    }
+
+    .dehta-two {
+        font-size: 100;
+    }
+
+    .foot {
+        padding: 0px;
+        gap: 6px;
+    }
+
+    .foot p {
+        font-size: 12px;
+    }
+
+    .foot h3 {
+        font-size: 16px;
+    }
+
+    .footer {
+        align-items: center;
+    }
+
+    .last {
+        justify-content: space-between;
+        align-items: center;
+        font-weight: bold;
+        font-size: 14px;
+    }
+}
